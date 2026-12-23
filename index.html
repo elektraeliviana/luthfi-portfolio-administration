@@ -1,0 +1,1152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="author" content="Luthfi Fauzan" />
+  <meta name="description" content="Administration and Document Control portfolio of Luthfi Fauzan: 81-page rulebook maintenance, staff SWOT records in MS Word, daily order and stock checks in MS Excel, and interactive office reporting dashboards." />
+  <title>Luthfi Fauzan | Administration &amp; Document Control Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('admin_portfolio_theme');
+        if (saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+
+  <!-- ====================================================================
+       STICKY FULL-WIDTH TOP BAR (omc.com / starry.com clarity)
+       ==================================================================== -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <!-- Top-Left Portfolio Switcher (LIVE URLs ONLY) -->
+      <div class="switcher" id="portfolioSwitcher">
+        <button
+          type="button"
+          class="switcher-btn"
+          id="switcherBtn"
+          aria-haspopup="menu"
+          aria-expanded="false"
+          aria-controls="switcherMenu"
+        >
+          <span class="switcher-dot" aria-hidden="true"></span>
+          <span class="switcher-brand">Luthfi Fauzan</span>
+          <span class="switcher-sep" aria-hidden="true">&middot;</span>
+          <span class="switcher-track">Administration</span>
+          <svg class="switcher-caret" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 7.5L10 12.5L15 7.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+
+        <div class="switcher-menu" id="switcherMenu" role="menu" aria-label="Switch live portfolio track">
+          <div class="switcher-label">Live Portfolio Tracks</div>
+          <a class="switcher-item" role="menuitem" href="https://luthfi-fauzan-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">
+            <span>
+              Main Hub
+              <small>luthfi-fauzan-portfolio.vercel.app</small>
+            </span>
+            <span class="pill-live">LIVE &nearr;</span>
+          </a>
+          <a class="switcher-item" role="menuitem" href="https://luthfi-fauzan-portfolio.vercel.app/portfolio-dossier/" target="_blank" rel="noopener noreferrer">
+            <span>
+              Ops &amp; Admin Dossier
+              <small>luthfi-fauzan-portfolio.vercel.app/portfolio-dossier/</small>
+            </span>
+            <span class="pill-live">LIVE &nearr;</span>
+          </a>
+          <div class="switcher-item is-current" role="menuitem" aria-current="page">
+            <span>
+              Administration
+              <small>Document Control, Stock &amp; Excel Reporting</small>
+            </span>
+            <span class="pill-current">CURRENT</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Top-Right Compact Actions -->
+      <div class="action-bar">
+        <button type="button" class="btn btn-icon" id="themeToggle" aria-label="Toggle dark or light theme" title="Switch between Crisp White and Dark mode">
+          <span id="themeIcon" aria-hidden="true">&#9790;</span>
+          <span id="themeLabel">Dark</span>
+        </button>
+        <a class="btn" href="assets/CV-Luthfi-Fauzan-Administration.pdf" target="_blank" rel="noopener noreferrer">
+          View Admin CV &nearr;
+        </a>
+        <a class="btn btn-primary" href="assets/Portfolio-Administration-Luthfi-Fauzan.pdf" download>
+          Download 16:9 PDF
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       STICKY 01-05 PROGRESS STRIP (Vermilion Active Indicator)
+       ==================================================================== -->
+  <nav class="progress-strip" aria-label="Section progress navigation">
+    <div class="progress-strip-inner">
+      <a class="strip-link is-active" href="#overview" data-section="overview"><span class="strip-num">01</span> Overview</a>
+      <span class="strip-sep" aria-hidden="true">|</span>
+      <a class="strip-link" href="#problem-framing" data-section="problem-framing"><span class="strip-num">02</span> Problem Framing</a>
+      <span class="strip-sep" aria-hidden="true">|</span>
+      <a class="strip-link" href="#case-studies" data-section="case-studies"><span class="strip-num">03</span> Real Case Studies</a>
+      <span class="strip-sep" aria-hidden="true">|</span>
+      <a class="strip-link" href="#dashboards" data-section="dashboards"><span class="strip-num">04</span> Admin Dashboards</a>
+      <span class="strip-sep" aria-hidden="true">|</span>
+      <a class="strip-link" href="#credentials-contact" data-section="credentials-contact"><span class="strip-num">05</span> Credentials &amp; Contact</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ====================================================================
+         SECTION 01: OMNICOM-INSPIRED EDITORIAL HERO
+         ==================================================================== -->
+    <section class="hero" id="overview">
+      <!-- Right-Bleeding Vermilion-Orange Segmented Circular Ring SVG -->
+      <div class="hero-ring-bleed" aria-hidden="true">
+        <svg class="hero-ring-svg" id="heroRingSvg" viewBox="0 0 560 560" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="280" cy="280" r="258" fill="none" stroke="currentColor" stroke-opacity="0.14" stroke-width="1" />
+          <circle cx="280" cy="280" r="196" fill="none" stroke="currentColor" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="4 6" />
+          <g class="hero-ring-rotor">
+            <!-- Smooth solid vermilion arc sweeping off the right viewport edge -->
+            <defs><filter id="ringHalo" filterUnits="userSpaceOnUse" x="-60" y="-60" width="680" height="680"><feGaussianBlur stdDeviation="11" /></filter></defs>
+            <path class="hero-ring-halo" d="M 221 59.8 A 228 228 0 1 1 221 500.2" fill="none" stroke="#FF5C28" stroke-opacity="0.38" stroke-width="34" filter="url(#ringHalo)" />
+            <path d="M 221 59.8 A 228 228 0 1 1 221 500.2" fill="none" stroke="#FF5C28" stroke-width="24" />
+            <!-- Graduated radial dash ticks completing the left-facing arc -->
+            <g stroke="#FF5C28" stroke-linecap="butt">
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="4.4" transform="rotate(200 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="3.8" transform="rotate(205 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="3.4" transform="rotate(210 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="3.0" transform="rotate(215 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.7" transform="rotate(220 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.5" transform="rotate(225 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.3" transform="rotate(230 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.2" transform="rotate(235 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.1" transform="rotate(240 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.0" transform="rotate(245 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.0" transform="rotate(250 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="1.9" transform="rotate(255 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="1.9" transform="rotate(260 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="1.8" transform="rotate(265 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="1.8" transform="rotate(270 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="1.8" transform="rotate(275 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="1.9" transform="rotate(280 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="1.9" transform="rotate(285 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.0" transform="rotate(290 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.0" transform="rotate(295 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.1" transform="rotate(300 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.2" transform="rotate(305 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.3" transform="rotate(310 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.5" transform="rotate(315 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="2.7" transform="rotate(320 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="3.0" transform="rotate(325 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="3.4" transform="rotate(330 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="3.8" transform="rotate(335 280 280)" />
+              <line x1="280" y1="40" x2="280" y2="64" stroke-width="4.4" transform="rotate(340 280 280)" />
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <div class="hero-wordmark">
+            <span class="wordmark-pip" aria-hidden="true"></span>
+            <span>LUTHFI FAUZAN &middot; ADMINISTRATION</span>
+          </div>
+
+          <h1 class="hero-headline">
+            Clear <em>written records</em> and <em>zero-discrepancy</em> daily counts.
+          </h1>
+
+          <!-- Asymmetric 2-Column Editorial Sub-Statement -->
+          <div class="hero-subgrid">
+            <div class="hero-kicker-col">
+              <p class="hero-kicker">
+                Built for accurate office administration and clean shift handoffs.
+              </p>
+              <div class="hero-gradient-rule" aria-hidden="true"></div>
+              <div class="hero-scope-tag">
+                Office Administration &middot; Document Control &middot; MS Word &amp; MS Excel
+              </div>
+            </div>
+
+            <div class="hero-pitch-col">
+              <p class="hero-pitch">
+                I keep written SOPs and rulebooks current, check daily MS Excel logs against physical stock and courier waybills, and hand the next shift records they can trust. Across 2.5+ years of community governance, garment floor order logging, and drop-point parcel dispatch, my focus stays on orderly files and counts that match.
+              </p>
+              <div class="hero-location">
+                <span class="loc-pip" aria-hidden="true"></span>
+                <span><strong>Bandung, West Java</strong> &middot; Open to <strong>Jabodetabek</strong> (Bekasi/Cikarang, Karawang, Tangerang) &amp; <strong>Remote</strong></span>
+              </div>
+              <div class="hero-ctas">
+                <a class="btn btn-vermilion" href="#case-studies">Inspect Case Studies &rarr;</a>
+                <a class="btn btn-editorial" href="#dashboards">Open Excel Dashboards &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean 3-Column Hairline Proof Strip (starry.com scannability) -->
+        <div class="proof-strip" aria-label="Verified administration metrics">
+          <div class="proof-col">
+            <div class="proof-index">01 &middot; DOCUMENT CONTROL &amp; STAFF OPS</div>
+            <div class="proof-metric">40,000+ Members &middot; 81-Page Rulebook</div>
+            <p class="proof-desc">Maintained, amended, and enforced across 16 staff for 2.5+ years in MS Word and MS Excel with zero major escalations.</p>
+          </div>
+          <div class="proof-col">
+            <div class="proof-index">02 &middot; ORDER &amp; PHYSICAL STOCK MATCH</div>
+            <div class="proof-metric">50-100 Daily Orders &middot; 0 Discrepancies</div>
+            <p class="proof-desc">Logged and verified daily garment orders in MS Excel against end-of-shift physical stock for a 6-person team.</p>
+          </div>
+          <div class="proof-col">
+            <div class="proof-index">03 &middot; ENTRY SPEED &amp; BILINGUAL FILES</div>
+            <div class="proof-metric">100 WPM (98% Acc.) &middot; C2 English</div>
+            <p class="proof-desc">Certified touch-typing speed paired with EF SET C2 English (71/100) and native Indonesian for fast, accurate records.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 02: 01-05 RADIAL ADMINISTRATION PROBLEM HUB
+         ==================================================================== -->
+    <section class="section section-alabaster" id="problem-framing">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-num">02</span> Problem Framing</div>
+            <h2 class="section-title">Five daily <em>administration bottlenecks</em> I structure and solve.</h2>
+            <p class="section-sub">
+              Most office errors start with an outdated SOP, an unlogged verbal instruction, or a spreadsheet row nobody checked against physical stock. Here is how I handle each one before shift close.
+            </p>
+          </div>
+        </div>
+
+        <!-- Desktop Radial HOW TO SVG Hub (Crisp White + Editorial Black + Vermilion Accents) -->
+        <div class="hub-desktop">
+          <svg class="hub-svg" viewBox="0 0 1080 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Radial diagram with center HOW TO hub connected to five numbered administration problem nodes 01 through 05">
+            <!-- Connector Lines -->
+            <g stroke="var(--border-strong)" stroke-width="1.6" stroke-dasharray="5 5" fill="none">
+              <line x1="540" y1="215" x2="215" y2="82" />
+              <line x1="540" y1="215" x2="215" y2="215" />
+              <line x1="540" y1="215" x2="215" y2="348" />
+              <line x1="540" y1="215" x2="865" y2="128" />
+              <line x1="540" y1="215" x2="865" y2="302" />
+            </g>
+
+            <!-- Center Omnicom-Styled Segmented Ring + Editorial Black Hub -->
+            <circle cx="540" cy="215" r="78" fill="var(--bg-canvas)" stroke="#FF5C28" stroke-width="2.2" stroke-dasharray="5 4" />
+            <circle cx="540" cy="215" r="63" fill="#0F1115" />
+            <text x="540" y="206" text-anchor="middle" fill="#FF5C28" font-family="'JetBrains Mono', monospace" font-size="10.5" font-weight="700" letter-spacing="1.6">ADMIN FOCUS</text>
+            <text x="540" y="232" text-anchor="middle" fill="#FFFFFF" font-family="'Plus Jakarta Sans', sans-serif" font-size="22" font-weight="800">HOW TO</text>
+
+            <!-- Node 01 (Top Left) -->
+            <g transform="translate(24, 28)">
+              <rect width="348" height="104" rx="8" fill="var(--bg-card)" stroke="var(--border-hairline)" stroke-width="1.5" />
+              <rect x="0" y="0" width="5" height="104" rx="2" fill="#FF5C28" />
+              <circle cx="34" cy="34" r="15" fill="#FF5C28" />
+              <text x="34" y="39" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">01</text>
+              <text x="60" y="33" fill="var(--ink-primary)" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">Keep Rulebooks Consistent</text>
+              <text x="60" y="55" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">Update 81 pages of SOPs and clauses</text>
+              <text x="60" y="73" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">so every shift enforces the exact same</text>
+              <text x="60" y="91" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">standard with clear amendment logs.</text>
+            </g>
+
+            <!-- Node 02 (Middle Left) -->
+            <g transform="translate(24, 163)">
+              <rect width="348" height="104" rx="8" fill="var(--bg-card)" stroke="var(--border-hairline)" stroke-width="1.5" />
+              <rect x="0" y="0" width="5" height="104" rx="2" fill="#0F1115" />
+              <circle cx="34" cy="34" r="15" fill="#0F1115" />
+              <text x="34" y="39" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">02</text>
+              <text x="60" y="33" fill="var(--ink-primary)" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">Run Unbiased 16-Staff Vetting</text>
+              <text x="60" y="55" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">Use scored interview rubrics, SWOT</text>
+              <text x="60" y="73" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">reviews, and 3-month conflict records</text>
+              <text x="60" y="91" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">in MS Word instead of guesswork.</text>
+            </g>
+
+            <!-- Node 03 (Bottom Left) -->
+            <g transform="translate(24, 298)">
+              <rect width="348" height="104" rx="8" fill="var(--bg-card)" stroke="var(--border-hairline)" stroke-width="1.5" />
+              <rect x="0" y="0" width="5" height="104" rx="2" fill="#B45309" />
+              <circle cx="34" cy="34" r="15" fill="#B45309" />
+              <text x="34" y="39" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">03</text>
+              <text x="60" y="33" fill="var(--ink-primary)" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">Catch Order Edge Cases Early</text>
+              <text x="60" y="55" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">Spot nameless custom orders, chat-flagged</text>
+              <text x="60" y="73" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">duplicates, and return requests before</text>
+              <text x="60" y="91" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">garments leave the production floor.</text>
+            </g>
+
+            <!-- Node 04 (Top Right) -->
+            <g transform="translate(708, 76)">
+              <rect width="348" height="108" rx="8" fill="var(--bg-card)" stroke="var(--border-hairline)" stroke-width="1.5" />
+              <rect x="0" y="0" width="5" height="108" rx="2" fill="#047857" />
+              <circle cx="34" cy="34" r="15" fill="#047857" />
+              <text x="34" y="39" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">04</text>
+              <text x="60" y="33" fill="var(--ink-primary)" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">Zero-Discrepancy Stock Match</text>
+              <text x="60" y="55" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">Reconcile daily MS Excel order rows and</text>
+              <text x="60" y="73" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">courier waybill manifests against physical</text>
+              <text x="60" y="91" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">counts before every shift cutoff.</text>
+            </g>
+
+            <!-- Node 05 (Bottom Right) -->
+            <g transform="translate(708, 248)">
+              <rect width="348" height="108" rx="8" fill="var(--bg-card)" stroke="var(--border-hairline)" stroke-width="1.5" />
+              <rect x="0" y="0" width="5" height="108" rx="2" fill="#1B3A5C" />
+              <circle cx="34" cy="34" r="15" fill="#1B3A5C" />
+              <text x="34" y="39" text-anchor="middle" fill="#FFFFFF" font-family="'JetBrains Mono', monospace" font-size="11.5" font-weight="700">05</text>
+              <text x="60" y="33" fill="var(--ink-primary)" font-family="'Plus Jakarta Sans', sans-serif" font-size="14" font-weight="700">Turn Daily Logs Into Dashboards</text>
+              <text x="60" y="55" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">Convert petty cash vouchers, H/I/A sheets,</text>
+              <text x="60" y="73" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">and SOP review dates into formula-driven</text>
+              <text x="60" y="91" fill="var(--ink-secondary)" font-family="'Inter', sans-serif" font-size="12">summaries managers can read in seconds.</text>
+            </g>
+          </svg>
+        </div>
+
+        <!-- Mobile Fallback Stack (< 768px) -->
+        <div class="hub-mobile-list" aria-label="Five daily administration problems">
+          <div class="hub-m-card">
+            <span class="hub-m-num">01</span>
+            <div>
+              <h3>Keep Rulebooks Consistent</h3>
+              <p class="body-sm">Update 81 pages of SOPs and clauses so every shift enforces one clear standard with written amendment logs.</p>
+            </div>
+          </div>
+          <div class="hub-m-card">
+            <span class="hub-m-num">02</span>
+            <div>
+              <h3>Run Unbiased 16-Staff Vetting</h3>
+              <p class="body-sm">Use scored interview rubrics, SWOT reviews, and 3-month conflict records in MS Word instead of guesswork.</p>
+            </div>
+          </div>
+          <div class="hub-m-card">
+            <span class="hub-m-num">03</span>
+            <div>
+              <h3>Catch Order Edge Cases Early</h3>
+              <p class="body-sm">Spot nameless custom orders, chat-flagged duplicates, and return requests before garments leave the floor.</p>
+            </div>
+          </div>
+          <div class="hub-m-card">
+            <span class="hub-m-num">04</span>
+            <div>
+              <h3>Zero-Discrepancy Stock Match</h3>
+              <p class="body-sm">Reconcile daily MS Excel order rows and courier waybill manifests against physical counts before shift cutoffs.</p>
+            </div>
+          </div>
+          <div class="hub-m-card">
+            <span class="hub-m-num">05</span>
+            <div>
+              <h3>Turn Daily Logs Into Dashboards</h3>
+              <p class="body-sm">Convert petty cash vouchers, H/I/A sheets, and SOP review dates into formula-driven views for fast review.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 03: REAL ADMINISTRATION CASE STUDIES & SANITIZED EXHIBITS
+         (scout Context -> Process -> Verified Output Pacing)
+         ==================================================================== -->
+    <section class="section" id="case-studies">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-num">03</span> Real Case Studies &amp; Sanitized Exhibits</div>
+            <h2 class="section-title">Field-tested <em>document control</em> and <em>physical stock</em> reconciliation.</h2>
+            <p class="section-sub">
+              Three real operational roles framed through Context &rarr; Process &rarr; Verified Output, paired with sanitized structure exhibits from my MS Word and MS Excel workflows.
+            </p>
+          </div>
+          <span class="badge badge-redacted">Sanitized Structure &middot; Names Redacted</span>
+        </div>
+
+        <!-- ==============================================================
+             CASE STUDY 01: EMPIRE OF CAVEINE (JUN 2024 - PRESENT)
+             ============================================================== -->
+        <div class="case-block">
+          <div class="case-meta-bar">
+            <div>
+              <div class="case-kicker">CASE STUDY 01 &middot; JUN 2024 - PRESENT (2.5+ YEARS)</div>
+              <h3 class="case-heading">Empire of Caveine: 81-Page Rulebook Upkeep &amp; 16-Staff Governance</h3>
+              <p class="case-role">Head Administrator / Operations &amp; Community Manager (Remote, Freelance) &middot; 40,000+ Members &middot; MS Word &amp; MS Excel</p>
+            </div>
+            <span class="badge badge-redacted">Sanitized Structure &middot; Names Redacted</span>
+          </div>
+
+          <!-- Context -> Process -> Verified Output -->
+          <div class="story-triad">
+            <article class="story-card">
+              <div class="story-label">01 &middot; Context</div>
+              <p>
+                Empire of Caveine serves <strong>40,000+ active members</strong>. Leadership originally wrote the community's <strong>81-page rulebook</strong> (<em>Piagam Agung</em> 33 pp. and <em>Kitab Hukum</em> 48 pp.), covering six violation tiers (<em>Golongan I-VI</em>). Organized rule-challengers regularly tested policy loopholes across shifts, requiring one consistent written standard for all 16 staff members.
+              </p>
+            </article>
+            <article class="story-card is-process">
+              <div class="story-label">02 &middot; Process &rarr; MS Word &amp; MS Excel</div>
+              <p>
+                Over <strong>2.5+ years</strong>, I maintained, amended, and enforced all 81 pages through objective written procedures and selective staff vetting. I drafted <strong>3-to-14-page staff SWOT reviews</strong>, scored trial recruitment reports, interview panel evaluations, and 3-month conflict logs in <strong>MS Word</strong>, and tracked live moderation queues and staff task backlogs in <strong>MS Excel</strong>.
+              </p>
+            </article>
+            <article class="story-card is-outcome">
+              <div class="story-label">03 &middot; Verified Output</div>
+              <p>
+                <strong>Zero major escalations</strong> across 2.5+ years of daily operations. Every staff candidate passed the same scored MS Word interview rubric, written clause updates closed recurring loopholes cleanly, and all 16 staff handed off shifts from shared MS Excel task backlogs.
+              </p>
+            </article>
+          </div>
+
+          <!-- Exhibits A, B, C (Empire of Caveine) -->
+          <div class="exhibit-grid-3">
+            <!-- Exhibit A -->
+            <article class="exhibit-card" data-exhibit="caveine-a">
+              <div class="exhibit-head">
+                <div>
+                  <div class="exhibit-code">EXHIBIT A &middot; MS WORD VERSION CONTROL</div>
+                  <h4 class="exhibit-title">81-Page Rulebook Amendment &amp; Clause Log</h4>
+                </div>
+                <span class="badge badge-redacted">Sanitized Structure &middot; Names Redacted</span>
+              </div>
+              <p class="body-sm">Leadership originally wrote the 81-page baseline (<em>Piagam Agung</em> 33 pp., <em>Kitab Hukum</em> 48 pp.); I tracked and enforced clause amendments in MS Word.</p>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Clause</th>
+                      <th>Book</th>
+                      <th>Amendment Scope</th>
+                      <th class="ctr">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="mono">Pasal 3C</td>
+                      <td><em>Kitab Hukum</em></td>
+                      <td>Full chat-context check for cropped screenshots</td>
+                      <td class="ctr"><span class="status-chip status-current">Enforced</span></td>
+                    </tr>
+                    <tr>
+                      <td class="mono">Pasal 6</td>
+                      <td><em>Kitab Hukum</em></td>
+                      <td>Staff timeout caps (max 3d Gol. I-II; 7d Gol. III)</td>
+                      <td class="ctr"><span class="status-chip status-current">Enforced</span></td>
+                    </tr>
+                    <tr>
+                      <td class="mono">Pasal 12A</td>
+                      <td><em>Kitab Hukum</em></td>
+                      <td>Disclosure boundary for automated spam</td>
+                      <td class="ctr"><span class="status-chip status-current">Enforced</span></td>
+                    </tr>
+                    <tr>
+                      <td class="mono">Pasal 13-14</td>
+                      <td><em>Piagam Agung</em></td>
+                      <td>Raid lockdown protocol &amp; alt-account evasion</td>
+                      <td class="ctr"><span class="status-chip status-current">Enforced</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- Exhibit B -->
+            <article class="exhibit-card" data-exhibit="caveine-b">
+              <div class="exhibit-head">
+                <div>
+                  <div class="exhibit-code">EXHIBIT B &middot; MS WORD STAFF VETTING (3-14 PP.)</div>
+                  <h4 class="exhibit-title">Anonymized Staff SWOT &amp; Scored Rubric</h4>
+                </div>
+                <span class="badge badge-redacted">Sanitized Structure &middot; Names Redacted</span>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Panel Criterion</th>
+                      <th class="ctr">Wt</th>
+                      <th class="ctr">Cand. A</th>
+                      <th class="ctr">Cand. B</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Rule Citation Accuracy (<em>Gol. I-VI</em>)</td>
+                      <td class="ctr mono">30%</td>
+                      <td class="ctr mono">27/30</td>
+                      <td class="ctr mono">19/30</td>
+                    </tr>
+                    <tr>
+                      <td>Calm De-escalation Under Challenge</td>
+                      <td class="ctr mono">35%</td>
+                      <td class="ctr mono">32/35</td>
+                      <td class="ctr mono">22/35</td>
+                    </tr>
+                    <tr>
+                      <td>Written Shift-Handoff Discipline</td>
+                      <td class="ctr mono">35%</td>
+                      <td class="ctr mono">31/35</td>
+                      <td class="ctr mono">25/35</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="swot-mini">
+                <div class="swot-cell"><strong>STRENGTH (S)</strong>Accurate clause citations and calm tone during appeals.</div>
+                <div class="swot-cell"><strong>WEAKNESS (W)</strong>Late shift-close summary notes on peak weekends.</div>
+                <div class="swot-cell"><strong>OPPORTUNITY (O)</strong>Pair with senior moderator on live raid drills.</div>
+                <div class="swot-cell"><strong>THREAT (T)</strong>Fatigue risk if shift roster is left unbalanced.</div>
+              </div>
+            </article>
+
+            <!-- Exhibit C -->
+            <article class="exhibit-card" data-exhibit="caveine-c">
+              <div class="exhibit-head">
+                <div>
+                  <div class="exhibit-code">EXHIBIT C &middot; MS EXCEL BACKLOG &amp; 3-MO CONFLICT LOG</div>
+                  <h4 class="exhibit-title">16-Staff Task Queue &amp; Quarterly Case Mix</h4>
+                </div>
+                <span class="badge badge-redacted">Sanitized Structure &middot; Names Redacted</span>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Task ID</th>
+                      <th>Owner</th>
+                      <th>Queue Item</th>
+                      <th class="ctr">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td class="mono">MOD-418</td>
+                      <td class="mono">Staff-03</td>
+                      <td>Appeal context review (<em>Bab VI</em>)</td>
+                      <td class="ctr"><span class="status-chip status-current">Closed</span></td>
+                    </tr>
+                    <tr>
+                      <td class="mono">MOD-419</td>
+                      <td class="mono">Staff-07</td>
+                      <td>Update raid-roster shift handoff note</td>
+                      <td class="ctr"><span class="status-chip status-current">Closed</span></td>
+                    </tr>
+                    <tr>
+                      <td class="mono">MOD-420</td>
+                      <td class="mono">Staff-11</td>
+                      <td>Verify trial moderator rubric sign-off</td>
+                      <td class="ctr"><span class="status-chip status-duesoon">In Review</span></td>
+                    </tr>
+                    <tr>
+                      <td class="mono">MOD-421</td>
+                      <td class="mono">Head Admin</td>
+                      <td>Archive Q3 MS Word conflict log (<code>CNF-Q3</code>)</td>
+                      <td class="ctr"><span class="status-chip status-current">Verified</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="mini-bars-box">
+                <div class="mini-bars-lbl">3-Month MS Word Conflict Log Share (Illustrative Structure)</div>
+                <div class="mini-bars">
+                  <div class="mini-bar-row">
+                    <span>Policy Loophole Tests</span>
+                    <div class="mini-bar-track"><div class="mini-bar-fill" style="width:42%"></div></div>
+                    <span class="mono">42%</span>
+                  </div>
+                  <div class="mini-bar-row">
+                    <span>Evidence / Context Appeals</span>
+                    <div class="mini-bar-track"><div class="mini-bar-fill is-navy" style="width:34%"></div></div>
+                    <span class="mono">34%</span>
+                  </div>
+                  <div class="mini-bar-row">
+                    <span>Shift / Raid Escalations</span>
+                    <div class="mini-bar-track"><div class="mini-bar-fill is-amber" style="width:24%"></div></div>
+                    <span class="mono">24%</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ==============================================================
+             CASE STUDIES 02 & 03: JAMIL INDUSTRY & J&T EXPRESS
+             ============================================================== -->
+        <div class="paired-grid">
+          <!-- Case Study 02: Jamil Industry + Exhibit D -->
+          <article class="case-panel is-primary" data-exhibit="jamil-d">
+            <div class="exhibit-head">
+              <div>
+                <div class="case-kicker">CASE STUDY 02 &middot; JUN 2025 - JUL 2025</div>
+                <h3 class="case-heading-sm">Jamil Industry (Garment Manufacturing)</h3>
+                <p class="case-role">Operations &amp; Administration Intern &middot; Kab. Bandung &middot; 6-Person Warehouse &amp; Floor Team</p>
+              </div>
+              <span class="badge badge-emerald">50-100 Daily Orders &middot; 0 Discrepancies</span>
+            </div>
+
+            <div class="mini-triad">
+              <div class="mini-step">
+                <strong>Context &rarr;</strong> Between <strong>50 and 100 daily garment orders</strong> moved across two production sections for a 6-person team, where unverified intake rows risked nameless custom jerseys or packed duplicates.
+              </div>
+              <div class="mini-step">
+                <strong>Process &rarr;</strong> I logged and checked all daily orders in <strong>MS Excel</strong>, caught <strong>nameless custom orders</strong>, <strong>chat-flagged duplicates</strong>, and <strong>return requests</strong> prior to packing, kept standardized reply templates in <strong>MS Word</strong>, and used <strong>CorelDraw strictly for typing/writing customer names onto garment-section label files (<code>CDR-SEC-A</code>, <code>CDR-SEC-B</code>) and nothing more</strong>.
+              </div>
+              <div class="mini-step">
+                <strong>Verified Output &rarr;</strong> Reconciled daily MS Excel order totals against end-of-shift physical stock with <strong>zero order discrepancies</strong>.
+              </div>
+            </div>
+
+            <div class="exhibit-subbar">
+              <span class="exhibit-code">EXHIBIT D &middot; SHIFT-CLOSE ORDER &amp; PHYSICAL STOCK MATCH</span>
+              <span class="badge badge-redacted">Sanitized Structure &middot; Names Redacted</span>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Shift Check</th>
+                    <th>Label File Ref</th>
+                    <th class="num">Excel Qty</th>
+                    <th class="num">Physical</th>
+                    <th class="ctr">Flag Action</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Standard Batch</td>
+                    <td class="mono">CDR-SEC-A</td>
+                    <td class="num">46</td>
+                    <td class="num">46</td>
+                    <td class="ctr"><span class="status-chip status-current">Matched (0)</span></td>
+                  </tr>
+                  <tr>
+                    <td>Custom Jersey</td>
+                    <td class="mono">CDR-SEC-B</td>
+                    <td class="num">28</td>
+                    <td class="num">28</td>
+                    <td class="ctr"><span class="status-chip status-duesoon">2 Nameless Held</span></td>
+                  </tr>
+                  <tr>
+                    <td>Chat Duplicate</td>
+                    <td class="mono">CDR-SEC-A</td>
+                    <td class="num">1</td>
+                    <td class="num">0</td>
+                    <td class="ctr"><span class="status-chip status-current">Removed Pre-Pack</span></td>
+                  </tr>
+                  <tr>
+                    <td>Return Request</td>
+                    <td class="mono">CDR-SEC-B</td>
+                    <td class="num">2</td>
+                    <td class="num">2</td>
+                    <td class="ctr"><span class="status-chip status-current">Logged &amp; Verified</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <!-- Case Study 03: J&T Express -->
+          <article class="case-panel is-support">
+            <div class="exhibit-head">
+              <div>
+                <div class="case-kicker">CASE STUDY 03 &middot; JUN 2022 - MAR 2024 (21 MOS)</div>
+                <h3 class="case-heading-sm">J&amp;T Express (Drop-Point Dispatch)</h3>
+                <p class="case-role">Drop-Point Admin Support &amp; Logistics Courier (Sprinter) &middot; Kab. Bandung</p>
+              </div>
+              <span class="badge badge-navy">20-50 Daily Parcels</span>
+            </div>
+
+            <div class="mini-triad">
+              <div class="mini-step">
+                <strong>Context &rarr;</strong> Daily parcel dispatch ran on strict drop-point cutoff times across 21 months (after classes on weekdays and full-time on free days and semester breaks), where an unverified manifest or unclear street address caused avoidable returns (<em>retur</em>).
+              </div>
+              <div class="mini-step">
+                <strong>Process &rarr;</strong> I matched daily printed courier waybill manifests line by line against physical parcel counts before dispatch cutoffs, logged formal <em>retur</em> entries for unclear or unknown addresses, and contacted recipients directly to confirm landmarks and RT/RW details.
+              </div>
+              <div class="mini-step">
+                <strong>Verified Output &rarr;</strong> Consistent manifest-to-parcel reconciliation before daily dispatch cutoffs and fewer avoidable <em>retur</em> parcels across 21 months.
+              </div>
+            </div>
+
+            <div class="exhibit-subbar">
+              <span class="exhibit-code">WAYBILL MANIFEST &amp; RETUR CUTOFF CHECK</span>
+              <span class="badge badge-redacted">Sanitized Structure &middot; Names Redacted</span>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Drop-Point Step</th>
+                    <th>Check Standard</th>
+                    <th class="ctr">Outcome</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Manifest Intake</td>
+                    <td>Printed waybill rows = physical parcel count</td>
+                    <td class="ctr"><span class="status-chip status-current">0 Missing</span></td>
+                  </tr>
+                  <tr>
+                    <td>Unclear Address Log</td>
+                    <td>Confirm landmark via chat or log formal <em>retur</em></td>
+                    <td class="ctr"><span class="status-chip status-current">Controlled <em>Retur</em></span></td>
+                  </tr>
+                  <tr>
+                    <td>Dispatch Cutoff</td>
+                    <td>Final manifest sign-off prior to daily close</td>
+                    <td class="ctr"><span class="status-chip status-current">On Schedule</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 04: 3-TIER INTERACTIVE MS EXCEL DASHBOARDS
+         ==================================================================== -->
+    <section class="section section-alabaster" id="dashboards">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-num">04</span> 3-Tier Interactive MS Excel Dashboards</div>
+            <h2 class="section-title">Formula-driven <em>MS Excel workbooks</em> and live office trackers.</h2>
+            <p class="section-sub">
+              Every chart and register below mirrors a downloadable two-tab <code>.xlsx</code> workbook built with live formulas. Switch tiers to inspect strategic budget variance, analytical attendance reliability, and operational SOP version control.
+            </p>
+          </div>
+          <span class="badge badge-practice">Practice / Sanitized Dataset</span>
+        </div>
+
+        <!-- Tier Switcher Tabs -->
+        <div class="tier-tabs" role="tablist" aria-label="Administration dashboard tiers">
+          <button type="button" class="tier-tab is-active" role="tab" aria-selected="true" aria-controls="panel-strategic" id="tab-strategic" data-tier="strategic">
+            <span class="tier-tag">01 &middot; STRATEGIC TIER</span>
+            Option B: Office Budget &amp; Petty Cash
+          </button>
+          <button type="button" class="tier-tab" role="tab" aria-selected="false" aria-controls="panel-analytical" id="tab-analytical" data-tier="analytical">
+            <span class="tier-tag">02 &middot; ANALYTICAL TIER</span>
+            Option D: 12-Month H/I/A Attendance
+          </button>
+          <button type="button" class="tier-tab" role="tab" aria-selected="false" aria-controls="panel-operational" id="tab-operational" data-tier="operational">
+            <span class="tier-tag">03 &middot; OPERATIONAL TIER</span>
+            Option A: SOP Revision Register
+          </button>
+        </div>
+
+        <!-- ==============================================================
+             TIER 1 (STRATEGIC): Option B - Office Expense & Budget Tracker
+             ============================================================== -->
+        <div class="dashboard-panel is-active" id="panel-strategic" role="tabpanel" aria-labelledby="tab-strategic">
+          <div class="dash-toolbar">
+            <div class="dash-title-group">
+              <h3>Office Expense &amp; Monthly Budget Tracker (FY 2026)</h3>
+              <span class="badge badge-practice">Practice / Sanitized Dataset</span>
+            </div>
+            <a class="btn btn-vermilion" href="assets/excel/Office_Expense_Monthly_Budget_Tracker.xlsx" download>
+              Download .xlsx Workbook &rarr;
+            </a>
+          </div>
+
+          <div class="kpi-row">
+            <div class="kpi-card">
+              <div class="kpi-lbl">Annual Budget</div>
+              <div class="kpi-val" id="exp-budget">IDR 151.0M</div>
+              <div class="kpi-sub">12-month operating cap</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-lbl">Actual Spend</div>
+              <div class="kpi-val" id="exp-actual">IDR 142.05M</div>
+              <div class="kpi-sub" id="exp-util">94.1% used (IDR 8.95M left)</div>
+            </div>
+            <div class="kpi-card is-amber">
+              <div class="kpi-lbl">Over-Budget Cluster</div>
+              <div class="kpi-val" id="exp-over">Jul - Aug</div>
+              <div class="kpi-sub">2 variance months flagged</div>
+            </div>
+            <div class="kpi-card is-emerald">
+              <div class="kpi-lbl">Verified Vouchers</div>
+              <div class="kpi-val" id="exp-verified">93.8%</div>
+              <div class="kpi-sub" id="exp-vcount">45 / 48 receipts verified</div>
+            </div>
+          </div>
+
+          <div class="analytical-stage">
+            <div class="chart-canvas-card">
+              <div class="exhibit-head" style="margin-bottom:14px;">
+                <div>
+                  <div class="exhibit-code">COMBO CHART &middot; ACTUAL BARS VS. BUDGET CEILING LINE</div>
+                  <h4>Monthly Spend vs. Budget Cap with Jul - Aug Variance Focus Window</h4>
+                </div>
+                <span class="badge badge-practice">Dashed Box = Over-Budget Alert</span>
+              </div>
+              <div class="chart-wrap">
+                <canvas id="budgetChart" aria-label="Monthly Office Expense Actual Spend versus Budget ceiling combo chart highlighting July and August variance"></canvas>
+              </div>
+              <div class="formula-bar">
+                <strong>Live Excel Formulas:</strong>
+                <code>=SUMIFS('Expense Ledger'!$F$6:$F$53,'Expense Ledger'!$B$6:$B$53,A8)</code> &nbsp;|&nbsp;
+                <code>=IF(C8&gt;B8,"OVER BUDGET",IF(C8&gt;=B8*0.9,"WATCH (&gt;90%)","ON TRACK"))</code>
+              </div>
+            </div>
+
+            <aside class="callout-rail" aria-label="Strategic budget takeaways">
+              <div class="pointer-callout is-vermilion">
+                <div class="pointer-title">Variance Cluster (Jul - Aug)</div>
+                <p>Two consecutive months crossed the IDR 13.0M cap (+IDR 1.95M in Jul, +IDR 1.55M in Aug) due to unscheduled printer drum replacement and annual 6-unit AC overhaul.</p>
+              </div>
+              <div class="pointer-callout is-navy">
+                <div class="pointer-title">Voucher Audit Discipline</div>
+                <p>45 of 48 petty cash vouchers carry verified receipts (93.8%). Three open receipts (Jul, Aug, Dec) stay flagged as <code>Follow Up</code> until physical bills clear.</p>
+              </div>
+              <div class="pointer-callout is-emerald">
+                <div class="pointer-title">Full-Year Budget Control</div>
+                <p>Tighter Q4 stationery caps held full-year spend at IDR 142.05M, finishing IDR 8.95M below the IDR 151.0M annual ceiling.</p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="practice-footnote">
+            <span>Representative operational dataset built to demonstrate MS Excel and dashboard reporting workflow.</span>
+            <span class="mono">Workbook: Office_Expense_Monthly_Budget_Tracker.xlsx (2 tabs: Monthly Summary, Expense Ledger)</span>
+          </div>
+        </div>
+
+        <!-- ==============================================================
+             TIER 2 (ANALYTICAL): Option D - 12-Month Staff Attendance Matrix
+             ============================================================== -->
+        <div class="dashboard-panel" id="panel-analytical" role="tabpanel" aria-labelledby="tab-analytical">
+          <div class="dash-toolbar">
+            <div class="dash-title-group">
+              <h3>12-Month Staff Attendance &amp; Admin KPI Matrix (Feb 2026 - Jan 2027)</h3>
+              <span class="badge badge-practice">Practice / Sanitized Dataset</span>
+            </div>
+            <a class="btn btn-vermilion" href="assets/excel/Staff_Attendance_Admin_KPI_Matrix_12M.xlsx" download>
+              Download .xlsx Workbook &rarr;
+            </a>
+          </div>
+
+          <div class="kpi-row">
+            <div class="kpi-card is-emerald">
+              <div class="kpi-lbl">Team Avg % Hadir</div>
+              <div class="kpi-val" id="att-avg">86.8%</div>
+              <div class="kpi-sub">Across 12 anonymized staff</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-lbl">On-Time Reports (H)</div>
+              <div class="kpi-val" id="att-h">125</div>
+              <div class="kpi-sub">Out of 144 monthly slots</div>
+            </div>
+            <div class="kpi-card is-amber">
+              <div class="kpi-lbl">Approved Leave (I)</div>
+              <div class="kpi-val" id="att-i">14</div>
+              <div class="kpi-sub">All logged with backup cover</div>
+            </div>
+            <div class="kpi-card is-vermilion">
+              <div class="kpi-lbl">Unexcused (A)</div>
+              <div class="kpi-val" id="att-a">5</div>
+              <div class="kpi-sub">Concentrated in Aug 26 &amp; STF-11</div>
+            </div>
+          </div>
+
+          <div class="analytical-stage">
+            <div class="chart-canvas-card">
+              <div class="heatmap-axis-note">
+                <span class="axis-pill">&rarr; Read Across: Individual 12-Month Reliability (% Hadir)</span>
+                <span class="axis-pill">&darr; Read Down: Monthly Team Coverage Dip (Aug 26 = 75.0%)</span>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table hm-table" id="attendanceTable">
+                  <thead>
+                    <tr id="attendanceHead"></tr>
+                  </thead>
+                  <tbody id="attendanceBody"></tbody>
+                  <tfoot id="attendanceFoot"></tfoot>
+                </table>
+              </div>
+              <div class="formula-bar">
+                <strong>Zero-Safe Formula:</strong>
+                <code>=IF(COUNTA(C6:N6)=0,0,COUNTIF(C6:N6,"H")/COUNTA(C6:N6))</code>
+              </div>
+            </div>
+
+            <aside class="callout-rail" aria-label="Attendance heatmap explanations">
+              <div class="pointer-callout is-vermilion">
+                <div class="pointer-title">&darr; Vertical Pattern: Aug 26 Dip</div>
+                <p>Team reporting dipped to 75.0% in Aug 26 (2 unexcused <code>A</code> + 1 sick leave <code>I</code>). Spotting the vertical cluster triggers backup shift cover before queues slip.</p>
+              </div>
+              <div class="pointer-callout is-navy">
+                <div class="pointer-title">&rarr; Horizontal Pattern: Coaching Signal</div>
+                <p>7 of 12 staff reached <em>Sangat Bagus</em> (&ge;90%). Night-shift role <code>STF-11</code> (66.7%) logged 2 unexcused gaps and entered a scheduled coaching check-in.</p>
+              </div>
+              <div class="pointer-callout is-emerald">
+                <div class="pointer-title">Plain-English Formula Guard</div>
+                <p>I check <code>COUNTA(...)=0</code> before dividing so a new hire with blank monthly cells never breaks team averages with a <code>#DIV/0!</code> error.</p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="practice-footnote">
+            <span>Representative operational dataset built to demonstrate MS Excel and dashboard reporting workflow.</span>
+            <span class="mono">Workbook: Staff_Attendance_Admin_KPI_Matrix_12M.xlsx (2 tabs: Attendance KPI Matrix, Leave &amp; Absence Ledger)</span>
+          </div>
+        </div>
+
+        <!-- ==============================================================
+             TIER 3 (OPERATIONAL): Option A - Document Control & SOP Register
+             ============================================================== -->
+        <div class="dashboard-panel" id="panel-operational" role="tabpanel" aria-labelledby="tab-operational">
+          <div class="dash-toolbar">
+            <div class="dash-title-group">
+              <h3>Document Control &amp; SOP Revision Register</h3>
+              <span class="badge badge-practice">Practice / Sanitized Dataset</span>
+            </div>
+            <a class="btn btn-vermilion" href="assets/excel/Document_Control_SOP_Revision_Register.xlsx" download>
+              Download .xlsx Workbook &rarr;
+            </a>
+          </div>
+
+          <div class="kpi-row">
+            <div class="kpi-card">
+              <div class="kpi-lbl">Controlled SOPs</div>
+              <div class="kpi-val" id="sop-total">14</div>
+              <div class="kpi-sub">Across 6 admin functions</div>
+            </div>
+            <div class="kpi-card is-emerald">
+              <div class="kpi-lbl">Current</div>
+              <div class="kpi-val" id="sop-current">8</div>
+              <div class="kpi-sub">Review due &gt; 30 days</div>
+            </div>
+            <div class="kpi-card is-amber">
+              <div class="kpi-lbl">Due Soon (&le;30d)</div>
+              <div class="kpi-val" id="sop-duesoon">3</div>
+              <div class="kpi-sub">Queued for owner check</div>
+            </div>
+            <div class="kpi-card is-vermilion">
+              <div class="kpi-lbl">Overdue</div>
+              <div class="kpi-val" id="sop-overdue">3</div>
+              <div class="kpi-sub">Immediate amendment needed</div>
+            </div>
+          </div>
+
+          <div class="analytical-stage">
+            <div class="chart-canvas-card">
+              <div class="filter-bar" role="group" aria-label="Filter SOP register by status">
+                <button type="button" class="filter-btn is-active" data-sop-filter="All">All (<span id="cnt-all">14</span>)</button>
+                <button type="button" class="filter-btn" data-sop-filter="Current">Current (<span id="cnt-current">8</span>)</button>
+                <button type="button" class="filter-btn" data-sop-filter="Due Soon">Due Soon (<span id="cnt-duesoon">3</span>)</button>
+                <button type="button" class="filter-btn" data-sop-filter="Overdue">Overdue (<span id="cnt-overdue">3</span>)</button>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table" id="sopTable">
+                  <thead>
+                    <tr>
+                      <th>Doc ID</th>
+                      <th>Document Title</th>
+                      <th>Department</th>
+                      <th class="ctr">Ver</th>
+                      <th>Owner</th>
+                      <th class="ctr">Last Amended</th>
+                      <th class="ctr">Review Due</th>
+                      <th class="ctr">Status</th>
+                    </tr>
+                  </thead>
+                  <tbody id="sopBody"></tbody>
+                </table>
+              </div>
+              <div class="formula-bar">
+                <strong>Automated Status Formula:</strong>
+                <code>=IF(G7&lt;$B$4,"Overdue",IF(G7-$B$4&lt;=$D$4,"Due Soon","Current"))</code>
+              </div>
+            </div>
+
+            <aside class="callout-rail" aria-label="Operational SOP register takeaways">
+              <div class="pointer-callout is-vermilion">
+                <div class="pointer-title">3 Overdue SOPs Flagged</div>
+                <p><code>SOP-OPS-006</code> (Custom Order Verification), <code>SOP-HR-010</code> (SWOT Review), and <code>SOP-ADM-014</code> (Conflict Redaction) sit past their review date and move to first priority.</p>
+              </div>
+              <div class="pointer-callout">
+                <div class="pointer-title">30-Day Early Warning</div>
+                <p>Three documents enter the <code>Due Soon</code> window within 30 days, so document owners have time to draft edits before expiry.</p>
+              </div>
+              <div class="pointer-callout is-navy">
+                <div class="pointer-title">Revision Trail in Tab 2</div>
+                <p>The downloadable workbook pairs this register with a 14-entry chronological Revision Log tracking prior versions, dates, and sign-off roles.</p>
+              </div>
+            </aside>
+          </div>
+
+          <div class="practice-footnote">
+            <span>Representative operational dataset built to demonstrate MS Excel and dashboard reporting workflow.</span>
+            <span class="mono">Workbook: Document_Control_SOP_Revision_Register.xlsx (2 tabs: SOP Master Register, Revision Log)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 05: 3-STAGE ADMIN WORKFLOW, EDUCATION, CREDENTIALS & CONTACT
+         ==================================================================== -->
+    <section class="section" id="credentials-contact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-num">05</span> Workflow, Credentials &amp; Direct Contact</div>
+            <h2 class="section-title">Daily <em>three-stage workflow</em>, verified credentials, and direct channels.</h2>
+            <p class="section-sub">
+              Available for Office Administration, Document Control, General Affairs, and Operations Admin roles in Bandung, Jabodetabek (Bekasi/Cikarang, Karawang, Tangerang), or Remote.
+            </p>
+          </div>
+          <span class="badge badge-emerald">Open to Relocation &amp; Remote</span>
+        </div>
+
+        <!-- Part A: 3-Stage Daily Admin Workflow -->
+        <div class="workflow-grid">
+          <article class="stage-card">
+            <div class="stage-num">Stage 01 &middot; Input &amp; Documentation</div>
+            <h3>Capture Clean Written Records</h3>
+            <p class="body-sm">
+              I draft long-form staff evaluations, clause amendments, reply templates, and organized label files quickly at 100 WPM so instructions stay clear across shifts.
+            </p>
+            <div class="stage-chips">
+              <span class="tool-chip">MS Word</span>
+              <span class="tool-chip">100 WPM Touch-Typing</span>
+              <span class="tool-chip">CorelDraw (Names-Only Label Files)</span>
+              <span class="tool-chip">Notion</span>
+            </div>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-num">Stage 02 &middot; Tracking &amp; Reconciliation</div>
+            <h3>Match Counts &amp; Keep Backlogs Honest</h3>
+            <p class="body-sm">
+              I verify daily order intakes, waybill manifests, petty cash receipts, and staff task queues in MS Excel using lookup, conditional, and summary formulas.
+            </p>
+            <div class="stage-chips">
+              <span class="tool-chip">MS Excel (VLOOKUP / XLOOKUP)</span>
+              <span class="tool-chip">SUMIFS / COUNTIF / Pivot Tables</span>
+              <span class="tool-chip">Clockify</span>
+              <span class="tool-chip">Discord Ops</span>
+            </div>
+          </article>
+
+          <article class="stage-card">
+            <div class="stage-num">Stage 03 &middot; Reporting &amp; Dashboards</div>
+            <h3>Deliver Scannable Office Summaries</h3>
+            <p class="body-sm">
+              I turn raw logs into structured trackers and printable summaries so managers can check budgets, H/I/A attendance, and SOP review status in seconds.
+            </p>
+            <div class="stage-chips">
+              <span class="tool-chip">Looker Studio</span>
+              <span class="tool-chip">Google Sheets/Docs (Practice Templates)</span>
+              <span class="tool-chip">HTML / PDF Reporting</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Part B: Formal Education & Verified Credentials -->
+        <div class="cred-grid">
+          <!-- Formal Education -->
+          <article class="card">
+            <div class="card-kicker">FORMAL EDUCATION</div>
+            <div class="edu-item">
+              <h3>Bachelor of Arts (S.Ag.) &middot; Quranic Studies &amp; Tafsir</h3>
+              <div class="edu-school">Institut Agama Islam Persis (IAIPI) Bandung &middot; 2024 - 2026 &middot; GPA 3.54 / 4.00</div>
+              <p class="body-sm">Coursework in Research Methodology, Statistics, Entrepreneurship, and English Discourse.</p>
+            </div>
+            <div class="edu-item is-second">
+              <h3>Diploma 2 (D2) &middot; Arabic Language &amp; Literature</h3>
+              <div class="edu-school">Ma'had Al-Imarat Bandung &middot; 2021 - 2024 &middot; Final Grade 72.06</div>
+              <p class="body-sm">Full Arabic-medium study in grammar, structured reading, text memorization, and a final graduation paper.</p>
+            </div>
+          </article>
+
+          <!-- Verified Credentials -->
+          <article class="card">
+            <div class="card-kicker">VERIFIED LANGUAGE, TYPING &amp; ANALYTICS CREDENTIALS</div>
+
+            <div class="cred-block">
+              <div class="exhibit-head">
+                <h3>EF SET English Certificate &middot; C2 Proficient (71/100)</h3>
+                <a class="badge badge-vermilion" href="https://cert.efset.org/yFmbSW" target="_blank" rel="noopener noreferrer">Verify Certificate &nearr;</a>
+              </div>
+              <p class="body-sm" style="margin-top:4px;">EF Education First (Nov 2026) &middot; Native Indonesian &amp; Sundanese, Intermediate Arabic reading.</p>
+              <div class="ef-scores">
+                <div class="ef-box"><strong>81 C2</strong><span>Speaking</span></div>
+                <div class="ef-box"><strong>80 C2</strong><span>Reading</span></div>
+                <div class="ef-box"><strong>63 C1</strong><span>Listening</span></div>
+                <div class="ef-box"><strong>59 B2</strong><span>Writing</span></div>
+              </div>
+            </div>
+
+            <div class="cred-block is-divided">
+              <h3>Certified Touch-Typing &middot; 100 WPM (98% Accuracy)</h3>
+              <p class="body-sm" style="margin-top:4px;">Typing.com (Aug 2026) &middot; Supports high-volume daily order entry, meeting minutes, and SOP amendments without transcription lag.</p>
+            </div>
+
+            <div class="cred-block is-divided">
+              <h3>RevoU Data Analytics Mini Course (DAMC)</h3>
+              <p class="body-sm" style="margin-top:4px;">RevoU / PT Revolusi Cita Edukasi (Dec 11, 2026) &middot; Certificate ID: <code>DAMC-071226-01-1-00112</code> &middot; Spreadsheet data cleaning, Pivot Tables, and executive reporting.</p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Part C: Crisp Editorial Contact & Download Grid -->
+        <div class="contact-tiles" aria-label="Direct contact and download links">
+          <a class="contact-tile" href="mailto:luthfifauzan353@gmail.com">
+            <span class="k">Email</span>
+            <span class="v">luthfifauzan353@gmail.com</span>
+          </a>
+          <a class="contact-tile" href="https://wa.me/6281235618410" target="_blank" rel="noopener noreferrer">
+            <span class="k">WhatsApp &nearr;</span>
+            <span class="v">+62 812-3561-8410</span>
+          </a>
+          <a class="contact-tile" href="https://www.linkedin.com/in/luthfifauzan1" target="_blank" rel="noopener noreferrer">
+            <span class="k">LinkedIn &nearr;</span>
+            <span class="v">linkedin.com/in/luthfifauzan1</span>
+          </a>
+          <a class="contact-tile" href="assets/CV-Luthfi-Fauzan-Administration.pdf" target="_blank" rel="noopener noreferrer">
+            <span class="k">Admin CV (PDF) &nearr;</span>
+            <span class="v">Open Administration CV</span>
+          </a>
+          <a class="contact-tile is-accent" href="assets/Portfolio-Administration-Luthfi-Fauzan.pdf" download>
+            <span class="k">16:9 Deck (PDF) &rarr;</span>
+            <span class="v">Download 16:9 Portfolio</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Luthfi Fauzan</strong> &middot; Administration &amp; Document Control Portfolio V3.0 &middot; Bandung, West Java
+      </div>
+      <div class="footer-links">
+        <a href="https://luthfi-fauzan-portfolio.vercel.app" target="_blank" rel="noopener noreferrer">&larr; Main Portfolio Hub</a>
+        <span aria-hidden="true">&middot;</span>
+        <a href="https://luthfi-fauzan-portfolio.vercel.app/portfolio-dossier/" target="_blank" rel="noopener noreferrer">Ops &amp; Admin Dossier &nearr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.4/dist/chart.umd.min.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

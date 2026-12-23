@@ -1,0 +1,111 @@
+{
+  "meta": {
+    "owner": "Luthfi Fauzan",
+    "track": "Administration & Document Control",
+    "location": "Bandung, West Java, Indonesia",
+    "availability": "Open to Relocation (Jabodetabek, Bekasi/Cikarang, Karawang, Tangerang) & Remote",
+    "practiceBadge": "Practice / Sanitized Dataset",
+    "practiceFootnote": "Representative operational dataset built to demonstrate MS Excel and dashboard workflow.",
+    "redactedBadge": "Sanitized Structure · Names Redacted"
+  },
+  "links": {
+    "mainHub": "https://luthfi-fauzan-portfolio.vercel.app",
+    "opsDossier": "https://luthfi-fauzan-portfolio.vercel.app/portfolio-dossier/",
+    "email": "mailto:luthfifauzan353@gmail.com",
+    "whatsapp": "https://wa.me/6281235618410",
+    "linkedin": "https://www.linkedin.com/in/luthfifauzan1",
+    "efset": "https://cert.efset.org/yFmbSW",
+    "adminCv": "assets/CV-Luthfi-Fauzan-Administration.pdf",
+    "pdfDeck": "assets/Portfolio-Administration-Luthfi-Fauzan.pdf"
+  },
+  "expense": {
+    "file": "assets/excel/Office_Expense_Monthly_Budget_Tracker.xlsx",
+    "filename": "Office_Expense_Monthly_Budget_Tracker.xlsx",
+    "totalBudget": 151000000,
+    "totalActual": 142050000,
+    "remainingBudget": 8950000,
+    "utilizationPct": 94.1,
+    "voucherCount": 48,
+    "verifiedVouchers": 45,
+    "pendingVouchers": 3,
+    "verifiedPct": 93.8,
+    "overBudgetMonths": ["Jul 2026", "Aug 2026"],
+    "monthly": [
+      { "month": "Jan", "fullMonth": "Jan 2026", "budget": 12000000, "actual": 10850000, "verified": 10850000, "variance": 1150000, "pctUsed": 90.4, "status": "WATCH (>90%)" },
+      { "month": "Feb", "fullMonth": "Feb 2026", "budget": 12000000, "actual": 10600000, "verified": 10600000, "variance": 1400000, "pctUsed": 88.3, "status": "ON TRACK" },
+      { "month": "Mar", "fullMonth": "Mar 2026", "budget": 12500000, "actual": 11650000, "verified": 11650000, "variance": 850000, "pctUsed": 93.2, "status": "WATCH (>90%)" },
+      { "month": "Apr", "fullMonth": "Apr 2026", "budget": 12000000, "actual": 10450000, "verified": 10450000, "variance": 1550000, "pctUsed": 87.1, "status": "ON TRACK" },
+      { "month": "May", "fullMonth": "May 2026", "budget": 12500000, "actual": 11450000, "verified": 11450000, "variance": 1050000, "pctUsed": 91.6, "status": "WATCH (>90%)" },
+      { "month": "Jun", "fullMonth": "Jun 2026", "budget": 12500000, "actual": 11100000, "verified": 11100000, "variance": 1400000, "pctUsed": 88.8, "status": "ON TRACK" },
+      { "month": "Jul", "fullMonth": "Jul 2026", "budget": 13000000, "actual": 14950000, "verified": 12600000, "variance": -1950000, "pctUsed": 115.0, "status": "OVER BUDGET" },
+      { "month": "Aug", "fullMonth": "Aug 2026", "budget": 13000000, "actual": 14550000, "verified": 12350000, "variance": -1550000, "pctUsed": 111.9, "status": "OVER BUDGET" },
+      { "month": "Sep", "fullMonth": "Sep 2026", "budget": 12500000, "actual": 11150000, "verified": 11150000, "variance": 1350000, "pctUsed": 89.2, "status": "ON TRACK" },
+      { "month": "Oct", "fullMonth": "Oct 2026", "budget": 12500000, "actual": 10950000, "verified": 10950000, "variance": 1550000, "pctUsed": 87.6, "status": "ON TRACK" },
+      { "month": "Nov", "fullMonth": "Nov 2026", "budget": 12500000, "actual": 11400000, "verified": 11400000, "variance": 1100000, "pctUsed": 91.2, "status": "WATCH (>90%)" },
+      { "month": "Dec", "fullMonth": "Dec 2026", "budget": 14000000, "actual": 12950000, "verified": 10000000, "variance": 1050000, "pctUsed": 92.5, "status": "WATCH (>90%)" }
+    ]
+  },
+  "attendance": {
+    "file": "assets/excel/Staff_Attendance_Admin_KPI_Matrix_12M.xlsx",
+    "filename": "Staff_Attendance_Admin_KPI_Matrix_12M.xlsx",
+    "months": ["Feb 26", "Mar 26", "Apr 26", "May 26", "Jun 26", "Jul 26", "Aug 26", "Sep 26", "Oct 26", "Nov 26", "Dec 26", "Jan 27"],
+    "teamAvgPct": 86.8,
+    "totalH": 125,
+    "totalI": 14,
+    "totalA": 5,
+    "topTierCount": 7,
+    "staff": [
+      { "id": "STF-01", "role": "Senior Admin Clerk", "codes": ["H","H","H","H","H","H","H","H","H","H","H","H"], "h": 12, "i": 0, "a": 0, "pct": 100.0, "tier": "Sangat Bagus" },
+      { "id": "STF-02", "role": "Document Controller", "codes": ["H","H","H","H","H","I","H","H","H","H","H","H"], "h": 11, "i": 1, "a": 0, "pct": 91.7, "tier": "Sangat Bagus" },
+      { "id": "STF-03", "role": "Order & Stock Admin", "codes": ["H","H","H","H","H","H","H","H","H","I","H","H"], "h": 11, "i": 1, "a": 0, "pct": 91.7, "tier": "Sangat Bagus" },
+      { "id": "STF-04", "role": "Shift Coordinator", "codes": ["H","H","I","H","H","H","H","H","H","H","H","H"], "h": 11, "i": 1, "a": 0, "pct": 91.7, "tier": "Sangat Bagus" },
+      { "id": "STF-05", "role": "Dispatch Admin Support", "codes": ["H","H","H","H","I","H","H","H","H","H","I","H"], "h": 10, "i": 2, "a": 0, "pct": 83.3, "tier": "Bagus" },
+      { "id": "STF-06", "role": "GA & Petty Cash Clerk", "codes": ["H","H","H","H","H","H","I","H","H","H","H","H"], "h": 11, "i": 1, "a": 0, "pct": 91.7, "tier": "Sangat Bagus" },
+      { "id": "STF-07", "role": "Data Entry Specialist", "codes": ["H","H","H","H","H","H","H","H","I","H","H","H"], "h": 11, "i": 1, "a": 0, "pct": 91.7, "tier": "Sangat Bagus" },
+      { "id": "STF-08", "role": "Operations Moderator", "codes": ["H","I","H","H","H","H","H","A","H","H","H","H"], "h": 10, "i": 1, "a": 1, "pct": 83.3, "tier": "Bagus" },
+      { "id": "STF-09", "role": "Onboarding Admin", "codes": ["H","H","H","I","H","H","A","H","H","H","H","I"], "h": 9, "i": 2, "a": 1, "pct": 75.0, "tier": "Cukup" },
+      { "id": "STF-10", "role": "Archive & Filing Staff", "codes": ["H","H","H","H","H","H","H","I","H","H","A","H"], "h": 10, "i": 1, "a": 1, "pct": 83.3, "tier": "Bagus" },
+      { "id": "STF-11", "role": "Night-Shift Support", "codes": ["H","H","I","H","A","H","A","H","H","I","H","H"], "h": 8, "i": 2, "a": 2, "pct": 66.7, "tier": "Kurang" },
+      { "id": "STF-12", "role": "Junior Admin Trainee", "codes": ["H","H","H","H","H","I","H","H","H","H","H","H"], "h": 11, "i": 1, "a": 0, "pct": 91.7, "tier": "Sangat Bagus" }
+    ],
+    "monthlyTeam": [
+      { "month": "Feb 26", "h": 12, "i": 0, "a": 0, "pct": 100.0 },
+      { "month": "Mar 26", "h": 11, "i": 1, "a": 0, "pct": 91.7 },
+      { "month": "Apr 26", "h": 10, "i": 2, "a": 0, "pct": 83.3 },
+      { "month": "May 26", "h": 11, "i": 1, "a": 0, "pct": 91.7 },
+      { "month": "Jun 26", "h": 10, "i": 1, "a": 1, "pct": 83.3 },
+      { "month": "Jul 26", "h": 10, "i": 2, "a": 0, "pct": 83.3 },
+      { "month": "Aug 26", "h": 9, "i": 1, "a": 2, "pct": 75.0 },
+      { "month": "Sep 26", "h": 10, "i": 1, "a": 1, "pct": 83.3 },
+      { "month": "Oct 26", "h": 11, "i": 1, "a": 0, "pct": 91.7 },
+      { "month": "Nov 26", "h": 10, "i": 2, "a": 0, "pct": 83.3 },
+      { "month": "Dec 26", "h": 10, "i": 1, "a": 1, "pct": 83.3 },
+      { "month": "Jan 27", "h": 11, "i": 1, "a": 0, "pct": 91.7 }
+    ]
+  },
+  "sop": {
+    "file": "assets/excel/Document_Control_SOP_Revision_Register.xlsx",
+    "filename": "Document_Control_SOP_Revision_Register.xlsx",
+    "auditDate": "2026-12-16",
+    "totalDocs": 14,
+    "currentCount": 8,
+    "dueSoonCount": 3,
+    "overdueCount": 3,
+    "rows": [
+      { "docId": "SOP-ADM-001", "title": "Petty Cash Voucher & Monthly Reconciliation Procedure", "department": "Administration", "version": "v2.4", "owner": "Admin Lead", "lastAmended": "2026-09-15", "reviewDue": "2027-03-15", "daysRemaining": 89, "status": "Current" },
+      { "docId": "SOP-ADM-002", "title": "Incoming Mail, Vendor Invoice & Archive Filing Standard", "department": "Administration", "version": "v1.8", "owner": "Admin Clerk", "lastAmended": "2026-10-01", "reviewDue": "2027-04-01", "daysRemaining": 106, "status": "Current" },
+      { "docId": "SOP-DOC-003", "title": "Master Rulebook & Policy Amendment Approval Flow", "department": "Document Control", "version": "v3.2", "owner": "Doc Controller", "lastAmended": "2026-11-10", "reviewDue": "2027-05-10", "daysRemaining": 145, "status": "Current" },
+      { "docId": "SOP-DOC-004", "title": "File Naming Convention & Folder Hierarchy Guide", "department": "Document Control", "version": "v2.1", "owner": "Doc Controller", "lastAmended": "2026-06-20", "reviewDue": "2026-12-28", "daysRemaining": 12, "status": "Due Soon" },
+      { "docId": "SOP-OPS-005", "title": "Daily Garment Order Logging & End-of-Shift Stock Match", "department": "Warehouse & Stock", "version": "v2.0", "owner": "Stock Admin", "lastAmended": "2026-08-12", "reviewDue": "2027-02-12", "daysRemaining": 58, "status": "Current" },
+      { "docId": "SOP-OPS-006", "title": "Custom Order Verification (Nameless & Duplicate Check)", "department": "Warehouse & Stock", "version": "v1.5", "owner": "Stock Admin", "lastAmended": "2026-05-18", "reviewDue": "2026-11-18", "daysRemaining": -28, "status": "Overdue" },
+      { "docId": "SOP-LOG-007", "title": "Courier Waybill Manifest & Parcel Count Cutoff SOP", "department": "Logistics Dispatch", "version": "v2.3", "owner": "Dispatch Admin", "lastAmended": "2026-10-22", "reviewDue": "2027-04-22", "daysRemaining": 127, "status": "Current" },
+      { "docId": "SOP-LOG-008", "title": "Unclear Address Follow-Up & Retur Prevention Guide", "department": "Logistics Dispatch", "version": "v1.4", "owner": "Dispatch Admin", "lastAmended": "2026-06-25", "reviewDue": "2027-01-05", "daysRemaining": 20, "status": "Due Soon" },
+      { "docId": "SOP-HR-009", "title": "Staff Trial Recruitment & Scored Interview Rubric", "department": "HR & Staff Ops", "version": "v2.2", "owner": "HR Admin", "lastAmended": "2026-09-28", "reviewDue": "2027-03-28", "daysRemaining": 102, "status": "Current" },
+      { "docId": "SOP-HR-010", "title": "Quarterly Staff SWOT Evaluation & Coaching Record", "department": "HR & Staff Ops", "version": "v1.9", "owner": "HR Admin", "lastAmended": "2026-05-05", "reviewDue": "2026-11-05", "daysRemaining": -41, "status": "Overdue" },
+      { "docId": "SOP-HR-011", "title": "Monthly Attendance Code (H/I/A) & Leave Ledger Guide", "department": "HR & Staff Ops", "version": "v1.6", "owner": "HR Admin", "lastAmended": "2026-11-01", "reviewDue": "2027-05-01", "daysRemaining": 136, "status": "Current" },
+      { "docId": "SOP-GA-012", "title": "Office Equipment Maintenance & Vendor Service Log", "department": "General Affairs", "version": "v1.3", "owner": "GA Coordinator", "lastAmended": "2026-07-01", "reviewDue": "2027-01-10", "daysRemaining": 25, "status": "Due Soon" },
+      { "docId": "SOP-GA-013", "title": "Quarterly Office Stationery & Consumables Reorder Cap", "department": "General Affairs", "version": "v1.7", "owner": "GA Coordinator", "lastAmended": "2026-10-14", "reviewDue": "2027-04-14", "daysRemaining": 119, "status": "Current" },
+      { "docId": "SOP-ADM-014", "title": "Quarterly Conflict & Escalation Log Redaction Standard", "department": "Document Control", "version": "v1.2", "owner": "Doc Controller", "lastAmended": "2026-04-10", "reviewDue": "2026-10-10", "daysRemaining": -67, "status": "Overdue" }
+    ]
+  }
+}
